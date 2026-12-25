@@ -170,7 +170,7 @@ docs/       the showcase page on GitHub Pages
 - `npx skills add` was run in an empty project for Claude Code. It found the one skill and copied all of its files.
 - The three films came first and the skill was written from them. It has not yet been used to make a film of another subject.
 - The code in `film/` drew stills of all three cars in this layout, and they match the same moments in the published films. The films have not been rendered again from start to finish in this layout.
-- `kit/import_versions.py` was tested with two exported GLB versions of KAGARI 86 (416 and 480 parts), and [film/first.py](film/first.py) drew them solid and as glass, on an RTX GPU and on the CPU.
+- `kit/import_versions.py` was tested with two exported GLB versions of KAGARI 86 (416 and 480 parts), and [film/first.py](film/first.py) drew them solid and as glass on an RTX GPU. One solid still was also drawn on the CPU.
 - An automatic check fails if the times and frame counts above, or the playbook inside the skill, drift from the code.
 - It was run on Windows 11 with an NVIDIA GPU. Other systems are untested.
 - The code is written for these three cars. For another subject, change how parts are selected by name and where the camera goes.
