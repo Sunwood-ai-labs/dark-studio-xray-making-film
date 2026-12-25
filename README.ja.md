@@ -29,7 +29,7 @@
 
 毎回何が問題で、何を変えたかは [2章](playbook/ja/2-story.md) にあります。
 
-## 🌑 この見た目を、言葉にすると
+## 🌑 スタイル：暗闇スタジオ・透視
 
 **ほぼ黒い空間に題材だけを浮かべ、細い光の筋で形を描き、1つの場面に短い1文だけを添える。**
 
@@ -109,14 +109,14 @@ bash build.sh opus ../kagari.mp4 music/kagari86.wav 0.3
 
 ## 🤖 スキルとして使う
 
-[skills/making-film](skills/making-film/SKILL.md) は、同じ作り方をAIエージェントに任せるためのスキルです。手引きの全章と依頼文を同梱しているので、フォルダを写すだけで使えます。
+[skills/dark-studio-xray-making-film](skills/dark-studio-xray-making-film/SKILL.md) は、同じスタイルのメイキング動画をAIエージェントに任せるためのスキルです。背景、光、透視、文字、カメラ、音の具体的な値も入っています。手引きの全章と依頼文を同梱しているので、フォルダを写すだけで使えます。
 
 ```bash
-cp -r skills/making-film ~/.claude/skills/     # Claude Code
-cp -r skills/making-film ~/.codex/skills/      # Codex
+cp -r skills/dark-studio-xray-making-film ~/.claude/skills/     # Claude Code
+cp -r skills/dark-studio-xray-making-film ~/.codex/skills/      # Codex
 ```
 
-写したあと「この設計の履歴からメイキング動画を作って」と頼みます。途中の記録があるかを調べ、話を組み、静止画を見せてから動画を描く順に進めます。
+写したあと「この設計の履歴から、暗闇スタジオ・透視スタイルのメイキング動画を作って」と頼みます。途中の記録があるかを調べ、話を組み、静止画を見せてから動画を描く順に進めます。
 
 ## 📁 フォルダの中身
 

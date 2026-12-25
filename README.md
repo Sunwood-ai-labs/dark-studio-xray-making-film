@@ -29,7 +29,7 @@ How to record a design while it is being made and turn that record into a film. 
 
 [Chapter 2](playbook/en/2-story.md) explains what was wrong each time and what changed.
 
-## 🌑 The look, in words
+## 🌑 The style: Dark Studio X-ray
 
 **One subject floats in an almost black space, thin lines of light draw its shape, and each scene carries one short sentence.**
 
@@ -109,14 +109,14 @@ In the code, KAGARI is `opus`, HITOKOBU is `sonnet` and KIRISAME is `glm`. [film
 
 ## 🤖 Use it as a skill
 
-[skills/making-film](skills/making-film/SKILL.md) lets an AI agent work the same way. It carries every chapter of the playbook and the briefs, so copying the folder is enough.
+[skills/dark-studio-xray-making-film](skills/dark-studio-xray-making-film/SKILL.md) lets an AI agent make films in the same style. It includes the actual values for the room, light, x-ray, words, camera and sound. It carries every chapter of the playbook and the briefs, so copying the folder is enough.
 
 ```bash
-cp -r skills/making-film ~/.claude/skills/     # Claude Code
-cp -r skills/making-film ~/.codex/skills/      # Codex
+cp -r skills/dark-studio-xray-making-film ~/.claude/skills/     # Claude Code
+cp -r skills/dark-studio-xray-making-film ~/.codex/skills/      # Codex
 ```
 
-Then ask: "Make a making film from this design history." The agent looks for saved versions, builds the story, and shows stills before it renders the film.
+Then ask: "Make a Dark Studio X-ray making film from this design history." The agent looks for saved versions, builds the story, and shows stills before it renders the film.
 
 ## 📁 Repository layout
 

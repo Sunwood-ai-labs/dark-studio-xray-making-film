@@ -4,6 +4,8 @@
 
 ## 日本語
 
+スタイル名：暗闇スタジオ・透視スタイル
+
 ```text
 【題材】ができるまでを、【60】秒のメイキング動画にしてください。
 
@@ -31,6 +33,8 @@
 ```
 
 ## English
+
+Style name: Dark Studio X-ray
 
 ```text
 Make a [60]-second film that shows how [the subject] was made.

@@ -41,7 +41,7 @@ export const versions = [
 
 export const rules = [
   ["light", {ja: ["光の筋で、形を描く", "細長い光を上と横と後ろに置く。曲面に映る筋の曲がり方で、丸みが分かる。"], en: ["Lines of light draw the shape", "Long, thin lights sit above, beside and behind. The bend of each reflection shows the curve."]}],
-  ["colour", {ja: ["変わった所だけ、色を付ける", "琥珀は新しい部品、赤は失敗した部品。ほかの場所に合図の色は使わない。"], en: ["Colour marks what changed", "Amber is a new part and red is a failed one. No other signal colours."]}],
+  ["colour", {ja: ["変わった所だけ、色を付ける", "新しい部品は琥珀などの差し色、失敗した部品は赤。ほかの場所に合図の色は使わない。"], en: ["Colour marks what changed", "New parts take one accent, such as amber. Failed parts turn red. No other signal colours."]}],
   ["words", {ja: ["1文だけ。箱は置かない", "白い細身の文字を1つ。帯も枠も札も外し、周りを空けておく。"], en: ["One sentence, no boxes", "Slim white letters, once per scene. No bars, frames or badges, just empty space."]}],
   ["glass", {ja: ["透かして、中を見せる", "別の図に切り替えない。車体を縁だけ光るガラスに変え、見せたい部品を残す。"], en: ["Glass shows what is inside", "No cut to a diagram. The body turns to glass with bright edges and the part in question stays."]}],
 ]
@@ -65,7 +65,7 @@ export const t = {
   ja: {title: "メイキング動画の作り方", skip: "本文へ", brand: "Making Film Playbook", lang: "English",
     h1: "メイキング動画の作り方", lead: "設計の途中を残し、光を当て、1本の映像にする。実際に作った動画を再生しながら、場面ごとの手順とコードを読めます。", go: "動画で見る",
     vh: "4回、作り直した", vp: "同じ車の、同じ「できていく」場面です。",
-    kh: "この見た目を、言葉にすると", kp: "ほぼ黒い空間に題材だけを浮かべ、細い光の筋で形を描き、1つの場面に短い1文だけを添える。", ka: "8つの決まりと、AIに渡せる依頼文を読む",
+    kh: "暗闇スタジオ・透視スタイル", kp: "ほぼ黒い空間に題材だけを浮かべ、細い光の筋で形を描き、1つの場面に短い1文だけを添える。", ka: "8つの決まりと、AIに渡せる依頼文を読む",
     fh: "場面ごとに、作り方", fp: "再生すると、いまの場面の作り方に切り替わります。下の線を押すと、その場面へ飛びます。",
     lh: "1つの場面を、ほどく", lp: "床が赤く光る5.2秒。文字と音は、描き終えた画にあとから重ねています。", lplay: "再生", lstop: "止める", kw: "文字", kf: "効果音", km: "曲",
     cad: "車の3Dデモで、部品を組み立ててみる", ph: "同じ作り方で、3台", pp: "設計したAIも、走る場所も違う3台です。光と文字の決まりは変えず、話とカメラだけを車に合わせました。",
@@ -75,7 +75,7 @@ export const t = {
   en: {title: "How to make a making film", skip: "Skip to content", brand: "Making Film Playbook", lang: "日本語",
     h1: "How to make a making film", lead: "Record a design while it is being made, light it, and turn it into a film. Play a real one and read how each scene was built.", go: "See it in the film",
     vh: "Made four times", vp: "The same car, in the same scenes of being made.",
-    kh: "The look, in words", kp: "One subject floats in an almost black space, thin lines of light draw its shape, and each scene carries one short sentence.", ka: "Read the eight rules and a brief for AI agents",
+    kh: "The style: Dark Studio X-ray", kp: "One subject floats in an almost black space, thin lines of light draw its shape, and each scene carries one short sentence.", ka: "Read the eight rules and a brief for AI agents",
     fh: "How each scene is made", fp: "Press play and the notes follow the film. Press the line below it to jump to a scene. The captions in the film are in Japanese.",
     lh: "Take one scene apart", lp: "5.2 seconds in which the floor glows red. Words and sound are added after the picture is finished.", lplay: "Play", lstop: "Stop", kw: "Words", kf: "Effects", km: "Music",
     cad: "Build the cars part by part in the 3D demo", ph: "The same method, three cars", pp: "A different AI designed each car for a different road. The rules for light and words stay the same. Only the story and the camera change.",

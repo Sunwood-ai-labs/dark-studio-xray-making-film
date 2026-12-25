@@ -10,7 +10,7 @@ The code behind the three films is in [film/](https://github.com/Sunwood-ai-labs
 
 ## Light up only what is new
 
-Compare with the version before and lower the new parts from above. They glow amber as they land and return to their own colour in about two seconds. No arrows and no explanation needed.
+Compare with the version before and lower the new parts from above. They glow in the accent colour (amber for KAGARI) as they land and return to their own colour in about two seconds. No arrows and no explanation needed.
 
 ## Turn it to glass
 
@@ -22,7 +22,7 @@ Replace the surface with thin glass whose edges shine when seen at an angle. Swi
 
 1. Everything turns to glass, and only the failed part glows red
 2. That part leaves upwards
-3. The corrected part comes down, glowing amber
+3. The corrected part comes down, glowing in the accent colour
 4. Everything returns to its own colour
 
 ![The car turns to glass and only the floor glows red](https://raw.githubusercontent.com/Sunwood-ai-labs/making-film-playbook/main/playbook/img/fail.jpg)

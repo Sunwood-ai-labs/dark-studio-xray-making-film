@@ -2,7 +2,7 @@
 
 **One subject floats in an almost black space, thin lines of light draw its shape, and each scene carries one short sentence.**
 
-This is the look we reached after four films. "Make it cool" or "in the style of X" brings a different picture to everyone's mind. The eight rules below describe one picture, and you can check a finished frame against them.
+We reached this look after four films and call it **Dark Studio X-ray**. "Make it cool" or "in the style of X" brings a different picture to everyone's mind. The eight rules below describe one picture, and you can check a finished frame against them.
 
 ![Lines of light draw the shape of a car in the dark](../../docs/media/look-light.jpg)
 
@@ -12,8 +12,8 @@ This is the look we reached after four films. "Make it cool" or "in the style of
 |---|---|---|---|
 | 1 | The background is almost black, with no walls and no horizon | The eye goes to the subject | The floor fades into the background colour with distance |
 | 2 | Long, thin lights trace edges and curves | A fully lit surface looks flat. The bend of a reflected line shows the form | Five lights: above, left, right, behind, front. Each is 6 to 18 times longer than it is wide |
-| 3 | Only the subject has colour. Two colours are signals | Colour then means something | Amber is a new part, red is a failed part. Lights are white or slightly blue |
-| 4 | Slim white serif letters, one sentence per scene, with a small second line if needed | Little reading leaves time to look | At a height of 1080: headline 72, numbers 60, small text 28 to 34 |
+| 3 | Only the subject has colour. Two colours are signals | Colour then means something | One accent for new parts, red for failed parts. The accent is amber for KAGARI and HITOKOBU and lime for KIRISAME. Lights are white or slightly blue |
+| 4 | Slim white serif letters, one sentence per scene, with a small second line if needed | Little reading leaves time to look | At a height of 1080: headline 66 to 72, numbers 60, small text 28 to 34 |
 | 5 | No boxes, bars, frames or badges | They make a film look like a report | Only the area right behind the letters is softly darkened |
 | 6 | The camera keeps moving, slowly | Viewers keep their bearings when the scene changes | One path joins the scenes of being made |
 | 7 | Show hidden parts through the subject | No need to cut to a diagram or an inset window | A plane passes and leaves thin glass with bright edges |
@@ -21,7 +21,7 @@ This is the look we reached after four films. "Make it cool" or "in the style of
 
 ![One sentence, with empty space around it](../../docs/media/look-words.jpg)
 
-The KAGARI film switches to white once, when its 480 parts come together, because scattered black parts need a visible outline. That is its only exception.
+All three films switch to white once, when every part comes together, because scattered dark parts need a visible outline. That is the only exception.
 
 ## When it goes wrong
 

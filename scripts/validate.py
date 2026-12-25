@@ -40,8 +40,8 @@ for p in files:
         ast.parse(p.read_text(encoding="utf-8"), str(p))
 check(True, "Python syntax")
 check(subprocess.run([sys.executable, str(ROOT / "scripts/sync_skill.py"), "--check"]).returncode == 0, "skill carries the current playbook")
-skill = (ROOT / "skills/making-film/SKILL.md").read_text(encoding="utf-8")
-check(re.match(r"---\nname: making-film\ndescription: .{40,1024}\n---\n", skill) is not None, "skill header")
+skill = (ROOT / "skills/dark-studio-xray-making-film/SKILL.md").read_text(encoding="utf-8")
+check(re.match(r"---\nname: dark-studio-xray-making-film\ndescription: .{40,1024}\n---\n", skill) is not None, "skill header")
 
 # The storyboard in the README must match the scene table that draws the film.
 sys.path.insert(0, str(ROOT / "film"))
