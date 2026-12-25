@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/readme/header.ja.png" alt="ガラスのように透けた車の床だけが赤く光る場面と、「メイキング動画の作り方」の文字" width="100%">
+<img src="assets/readme/header.ja.png" alt="ガラスのように透けた車の床だけが赤く光る場面と、「暗闇スタジオ・透視のメイキング動画」の文字" width="100%">
 
-# Making Film Playbook
+# Dark Studio X-ray Making Film
 
-設計の途中を残し、その記録を1本のメイキング動画にする手引きです。架空のラリーカー3台の動画を例に、見た目の決まり、場面の組み方、使ったコードまで公開しています。
+設計の途中の記録から、Blenderでメイキング動画を作るAIエージェント用スキルと、そのショーケースです。暗いスタジオに題材を浮かべ、透かして中を見せながら、部品0から完成までを1本にします。ショーケースでは、架空のラリーカー3台の動画を、全場面のコマと描いたコードつきで公開しています。
 
 [![CI status](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/actions/workflows/ci.yml) [![Latest release](https://img.shields.io/github/v/release/Sunwood-ai-labs/dark-studio-xray-making-film)](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/releases/latest) [![MIT license](https://img.shields.io/github/license/Sunwood-ai-labs/dark-studio-xray-making-film)](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/blob/main/LICENSE)
 
@@ -12,43 +12,7 @@
 
 </div>
 
-## 🎬 デモ
-
-[解説つきで動画を見る](https://sunwood-ai-labs.github.io/dark-studio-xray-making-film/?lang=ja)。再生に合わせて、いまの場面の作り方とコードへのリンクが切り替わります。4回の作り直しの見比べと、1つの場面を画・文字・効果音・曲に分けて聴き比べることもできます。
-
-<img src="assets/readme/demo-desktop.ja.png" alt="パソコンで開いたデモ。床が赤く光る場面の動画と、その作り方が並ぶ" width="100%">
-
-<img src="assets/readme/demo-mobile.ja.png" alt="スマホで開いた同じ動画と作り方" width="320">
-
-## 🔁 4回、作り直した
-
-| 1本目 54.5秒 | 2本目 61.7秒 | 3本目 138.8秒 | 4本目 121.6秒 |
-|---|---|---|---|
-| ![説明の帯と小窓がある1本目](docs/media/v1.jpg) | ![明るいスタジオの2本目](docs/media/v2.jpg) | ![過程を説明する3本目](docs/media/v3.jpg) | ![透けた車の床だけが赤い4本目](docs/media/v4.jpg) |
-| 資料に見えた | 完成品の紹介に見えた | 過程は伝わるが、長くて画がそろわない | 作る過程は暗い部屋で、カメラを止めずに。失敗も見せる |
-
-毎回何が問題で、何を変えたかは [2章](playbook/ja/2-story.md) にあります。
-
-## 🌑 スタイル：暗闇スタジオ・透視
-
-**ほぼ黒い空間に題材だけを浮かべ、細い光の筋で形を描き、1つの場面に短い1文だけを添える。**
-
-| 光の筋で形を描く | 変わった所だけ色を付ける | 1文だけ。箱は置かない | 透かして中を見せる |
-|---|---|---|---|
-| ![暗闇で光が車体をなぞる](docs/media/look-light.jpg) | ![透けた車の、失敗した床だけが赤い](docs/media/look-colour.jpg) | ![広く空けた画面に1文だけ](docs/media/look-words.jpg) | ![透けた車の中の駆動軸](docs/media/look-glass.jpg) |
-
-8つの決まりとその理由、外れたときの見分け方を [0章](playbook/ja/0-look.md) にまとめました。AIにそのまま渡せる依頼文は [prompts/look.md](prompts/look.md) です。
-
-## 📖 手引き
-
-0. [この見た目を、言葉にする](playbook/ja/0-look.md)：画を見て確かめられる8つの決まり
-1. [途中を残す](playbook/ja/1-record.md)：版ごとに何を保存しておくか
-2. [話を組む](playbook/ja/2-story.md)：場面の順番、失敗の選び方、見出しの短さ
-3. [画を作る](playbook/ja/3-picture.md)：光、透視、失敗、カメラ、動く部品
-4. [文字と音](playbook/ja/4-words-and-sound.md)：あとから重ねる文字、計算で作る効果音、曲の頼み方
-5. [描いて、確かめる](playbook/ja/5-render-and-check.md)：静止画から始め、分けて描き、ちらつきを探す
-
-## 🏁 サンプルはラリーカー3台
+## 🏁 ショーケース：ラリーカー3台
 
 | KAGARI 86 | HITOKOBU DR41 | KIRISAME 13 |
 |---|---|---|
@@ -61,7 +25,52 @@
 
 [![CADのリポジトリを開く。赤、黄色、紫のラリーカー3台](https://raw.githubusercontent.com/Sunwood-ai-labs/ai-rally-cars-cadquery/main/assets/readme/header.ja.png)](https://github.com/Sunwood-ai-labs/ai-rally-cars-cadquery/blob/main/README.ja.md)
 
-## 🎞️ コマで見る構成
+## 🤖 スキルを入れて、頼む
+
+```bash
+npx skills add Sunwood-ai-labs/dark-studio-xray-making-film
+```
+
+どのエージェントの、どのフォルダに入れるかは途中で選べます。手で入れるときは、このリポジトリをクローンしてフォルダを1つ写します。それだけで使えます。
+
+```bash
+cp -r skills/dark-studio-xray-making-film ~/.claude/skills/     # Claude Code
+cp -r skills/dark-studio-xray-making-film ~/.codex/skills/      # Codex
+```
+
+設計データのあるフォルダで、エージェントにこう頼みます。
+
+> この設計の履歴から、暗闇スタジオ・透視スタイルのメイキング動画を作って
+
+設計がこれからなら、先に記録を頼みます。
+
+> これから設計を始めます。あとで暗闇スタジオ・透視スタイルの動画にできるよう、版ごとに残しておいて
+
+## 🧭 スキルがやること
+
+| 手順 | エージェントがすること | 手元に残るもの |
+|---|---|---|
+| 1. 記録 | 途中の版を探す。設計前なら、残す仕組みを先に作る | 部品数と理由の付いた、版の一覧 |
+| 2. 話 | 本当にあった失敗を2〜3個選び、場面を並べる | 秒数と見出しの入った場面表 |
+| 3. 見た目 | 光、ガラス、色、文字、カメラの値を当てはめる | 題材に合わせた設定 |
+| 4. 静止画 | 1場面に2枚ずつ描き、読み取れない所を直す | 本番の前に確認できる一覧画像 |
+| 5. 描画 | 数コマで時間を測り、途中から再開できる形で描く | 全コマ |
+| 6. 文字と音 | 字幕、場面表に合わせた効果音、曲を重ねる | 1本にまとめたMP4 |
+| 7. 確認 | コマ数を数え、画面の数字を記録と照らす | 完成した動画と、演出した所の一覧 |
+
+**用意するもの**は、Blender 4.5、ffmpeg、Python、そして途中の版が残った設計です。番号付きのファイル、コミット、書き出したデータのどれでも使えます。完成品のモデルしかないときは、組み立ての動画を作り、過程は見せられないと伝えます。手順の全文は [SKILL.md](skills/dark-studio-xray-making-film/SKILL.md) にあります。
+
+## 🌑 スタイル：暗闇スタジオ・透視
+
+**ほぼ黒い空間に題材だけを浮かべ、細い光の筋で形を描き、1つの場面に短い1文だけを添える。**
+
+| 光の筋で形を描く | 変わった所だけ色を付ける | 1文だけ。箱は置かない | 透かして中を見せる |
+|---|---|---|---|
+| ![暗闇で光が車体をなぞる](docs/media/look-light.jpg) | ![透けた車の、失敗した床だけが赤い](docs/media/look-colour.jpg) | ![広く空けた画面に1文だけ](docs/media/look-words.jpg) | ![透けた車の中の駆動軸](docs/media/look-glass.jpg) |
+
+8つの決まりとその理由、外れたときの見分け方を [0章](playbook/ja/0-look.md) にまとめました。AIにそのまま渡せる依頼文は [prompts/look.md](prompts/look.md) です。
+
+## 🎞️ ショーケース：全場面のコマ
 
 KAGARI 86の全23場面です。1920×1080、毎秒30コマ、合計3,648コマで、121.6秒になります。
 
@@ -78,18 +87,37 @@ KAGARI 86の全23場面です。1920×1080、毎秒30コマ、合計3,648コマ�
 - 0:14.2から1:02.5までは、カメラが1本の道を通り続けます。通る点は [one_opus.py](film/one_opus.py) の `CAM` にあります。
 - 背景が白くなるのは、480の部品が集まる場面だけです。
 
-## 🧰 使ったもの
+## 🎬 ショーケース：解説つきの動画
 
-| 役割 | 使ったもの |
-|---|---|
-| 形を作り、途中を残す | CadQuery 2.8、[kit/rallykit.py](kit/rallykit.py) |
-| 画を描く | Blender 4.5のCycles。1コマ24サンプル＋ノイズ除去 |
-| 文字を重ねる | Python 3.12、Pillow、書体はKaisei Decol |
-| 効果音 | NumPyとSciPyで計算 |
-| 曲 | Lyria 4 |
-| 1本にまとめる | ffmpeg |
+[解説つきで動画を見る](https://sunwood-ai-labs.github.io/dark-studio-xray-making-film/?lang=ja)。再生に合わせて、いまの場面の作り方とコードへのリンクが切り替わります。4回の作り直しの見比べと、1つの場面を画・文字・効果音・曲に分けて聴き比べることもできます。
 
-## ▶️ 動かす
+<img src="assets/readme/demo-desktop.ja.png" alt="パソコンで開いたデモ。床が赤く光る場面の動画と、その作り方が並ぶ" width="100%">
+
+<img src="assets/readme/demo-mobile.ja.png" alt="スマホで開いた同じ動画と作り方" width="320">
+
+## 🔁 ショーケース：この形になるまでの4本
+
+| 1本目 54.5秒 | 2本目 61.7秒 | 3本目 138.8秒 | 4本目 121.6秒 |
+|---|---|---|---|
+| ![説明の帯と小窓がある1本目](docs/media/v1.jpg) | ![明るいスタジオの2本目](docs/media/v2.jpg) | ![過程を説明する3本目](docs/media/v3.jpg) | ![透けた車の床だけが赤い4本目](docs/media/v4.jpg) |
+| 資料に見えた | 完成品の紹介に見えた | 過程は伝わるが、長くて画がそろわない | 作る過程は暗い部屋で、カメラを止めずに。失敗も見せる |
+
+毎回何が問題で、何を変えたかは [2章](playbook/ja/2-story.md) にあります。
+
+## 📖 スキルに入っている手引き
+
+エージェントが手順ごとに読む資料です。人が読んでも分かるように書いてあります。
+
+0. [この見た目を、言葉にする](playbook/ja/0-look.md)：画を見て確かめられる8つの決まり
+1. [途中を残す](playbook/ja/1-record.md)：版ごとに何を保存しておくか
+2. [話を組む](playbook/ja/2-story.md)：場面の順番、失敗の選び方、見出しの短さ
+3. [画を作る](playbook/ja/3-picture.md)：光、透視、失敗、カメラ、動く部品
+4. [文字と音](playbook/ja/4-words-and-sound.md)：あとから重ねる文字、計算で作る効果音、曲の頼み方
+5. [描いて、確かめる](playbook/ja/5-render-and-check.md)：静止画から始め、分けて描き、ちらつきを探す
+
+## ▶️ ショーケースの動画を描く
+
+3台の動画のコードは、別の題材で作るときの出発点になります。
 
 [uv](https://docs.astral.sh/uv/)、Blender 4.5、NVIDIA RTXのGPU、ffmpegが必要です。Windowsでは Git Bash を使います。
 
@@ -107,30 +135,32 @@ bash build.sh opus ../kagari.mp4 music/kagari86.wav 0.3
 
 コードの中では、KAGARIを `opus`、HITOKOBUを `sonnet`、KIRISAMEを `glm` と呼んでいます。ファイルごとの役割は [film/README.md](film/README.md) にあります。
 
-## 🤖 スキルとして使う
+## 🧰 使ったもの
 
-[skills/dark-studio-xray-making-film](skills/dark-studio-xray-making-film/SKILL.md) は、同じスタイルのメイキング動画をAIエージェントに任せるためのスキルです。背景、光、透視、文字、カメラ、音の具体的な値も入っています。手引きの全章と依頼文を同梱しているので、フォルダを写すだけで使えます。
-
-```bash
-cp -r skills/dark-studio-xray-making-film ~/.claude/skills/     # Claude Code
-cp -r skills/dark-studio-xray-making-film ~/.codex/skills/      # Codex
-```
-
-写したあと「この設計の履歴から、暗闇スタジオ・透視スタイルのメイキング動画を作って」と頼みます。途中の記録があるかを調べ、話を組み、静止画を見せてから動画を描く順に進めます。
+| 役割 | 使ったもの |
+|---|---|
+| 形を作り、途中を残す | CadQuery 2.8、[kit/rallykit.py](kit/rallykit.py) |
+| 画を描く | Blender 4.5のCycles。1コマ24サンプル＋ノイズ除去 |
+| 文字を重ねる | Python 3.12、Pillow、書体はKaisei Decol |
+| 効果音 | NumPyとSciPyで計算 |
+| 曲 | Lyria 4 |
+| 1本にまとめる | ffmpeg |
 
 ## 📁 フォルダの中身
 
 ```text
-playbook/   手引きの本文（日本語・英語）
-film/       3台の動画を作ったコード。場面、文字、音、組み立て
+skills/     スキル本体。SKILL.mdと参照資料
+playbook/   参照資料の元になる手引き（日本語・英語）
+film/       ショーケースの動画を作ったコード。場面、文字、音、組み立て
 kit/        途中の版を残す道具
-skills/     手順と手引きを同梱したエージェント用スキル
 prompts/    見た目と曲の依頼文
-docs/       GitHub Pagesのデモ
+docs/       GitHub Pagesのショーケース
 ```
 
 ## 📐 確かめたこと
 
+- 空のプロジェクトで `npx skills add` を実行し、Claude Code用にスキル1つの全ファイルが入ることを見ています。
+- 先に3本の動画を作り、そのやり方をスキルにまとめました。スキルを使って別の題材の動画を作る確認は、まだしていません。
 - `film/` のコードをこの配置で動かし、3台とも静止画を描きました。同じ瞬間を公開中の動画のコマと比べ、同じ画になることを見ています。全編を最初から描き直す確認は、この配置ではしていません。
 - READMEの時刻とコマ数、スキルに同梱した手引きは、コードと食い違うと自動の検査で止まります。
 - 動かしたのはWindows 11とNVIDIAのGPUです。ほかの環境では試していません。

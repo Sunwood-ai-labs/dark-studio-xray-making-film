@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/readme/header.png" alt="A car turned to glass with its broken floor glowing red, and the words Making Film Playbook" width="100%">
+<img src="assets/readme/header.png" alt="A car turned to glass with its broken floor glowing red, and the words Dark Studio X-ray Making Film" width="100%">
 
-# Making Film Playbook
+# Dark Studio X-ray Making Film
 
-How to record a design while it is being made and turn that record into a film. The samples are the films of three fictional rally cars, with the rules of the look, the scene order and the code that made them.
+An agent skill and its showcase. The skill turns the saved history of a design into a making-of film in Blender: the subject floats in a dark studio, turns to glass to show its inside, and grows from zero parts to the finished thing. The showcase holds the films of three fictional rally cars, frame by frame, with the code that drew them.
 
 [![CI status](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/actions/workflows/ci.yml) [![Latest release](https://img.shields.io/github/v/release/Sunwood-ai-labs/dark-studio-xray-making-film)](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/releases/latest) [![MIT license](https://img.shields.io/github/license/Sunwood-ai-labs/dark-studio-xray-making-film)](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/blob/main/LICENSE)
 
@@ -12,43 +12,7 @@ How to record a design while it is being made and turn that record into a film. 
 
 </div>
 
-## 🎬 Live demo
-
-[Play the film with notes](https://sunwood-ai-labs.github.io/dark-studio-xray-making-film/?lang=en). The notes change with each scene and link to the code. You can also compare the four attempts and take one scene apart into picture, words, effects and music.
-
-<img src="assets/readme/demo-desktop.png" alt="The demo on a desktop: the film plays beside a note about the scene where the floor glows red" width="100%">
-
-<img src="assets/readme/demo-mobile.png" alt="The same film and notes on a phone" width="320">
-
-## 🔁 Made four times
-
-| First, 54.5 s | Second, 61.7 s | Third, 138.8 s | Fourth, 121.6 s |
-|---|---|---|---|
-| ![First film with caption bars and an inset window](docs/media/v1.jpg) | ![Second film in a bright studio](docs/media/v2.jpg) | ![Third film explaining the process](docs/media/v3.jpg) | ![Fourth film: a glass car with a red floor](docs/media/v4.jpg) |
-| It looked like a report | It introduced a finished product | The process was clear, but long and uneven | The making in one dark room, one camera path, failures included |
-
-[Chapter 2](playbook/en/2-story.md) explains what was wrong each time and what changed.
-
-## 🌑 The style: Dark Studio X-ray
-
-**One subject floats in an almost black space, thin lines of light draw its shape, and each scene carries one short sentence.**
-
-| Lines of light draw the shape | Colour marks what changed | One sentence, no boxes | Glass shows what is inside |
-|---|---|---|---|
-| ![Light runs along a car in the dark](docs/media/look-light.jpg) | ![A glass car whose failed floor glows red](docs/media/look-colour.jpg) | ![A single line of text with empty space around it](docs/media/look-words.jpg) | ![The drive shaft inside a glass car](docs/media/look-glass.jpg) |
-
-[Chapter 0](playbook/en/0-look.md) gives eight rules, their reasons and the signs that one is broken. [prompts/look.md](prompts/look.md) is a brief you can hand to an AI agent as it is.
-
-## 📖 The playbook
-
-0. [Put the look into words](playbook/en/0-look.md): eight rules you can check
-1. [Record the work](playbook/en/1-record.md): what to save for every version
-2. [Build the story](playbook/en/2-story.md): scene order, choosing failures, short headlines
-3. [Make the picture](playbook/en/3-picture.md): light, x-rays, failures, camera, moving parts
-4. [Words and sound](playbook/en/4-words-and-sound.md): captions on top, calculated effects, asking for music
-5. [Render and check](playbook/en/5-render-and-check.md): stills first, short jobs, hunting for flicker
-
-## 🏁 The samples: three rally cars
+## 🏁 Showcase: three rally cars
 
 | KAGARI 86 | HITOKOBU DR41 | KIRISAME 13 |
 |---|---|---|
@@ -61,7 +25,52 @@ The CAD code and design records of the cars are in a sister repository, [AI Rall
 
 [![Open the CAD repository: red, yellow and purple rally cars](https://raw.githubusercontent.com/Sunwood-ai-labs/ai-rally-cars-cadquery/main/assets/readme/header.png)](https://github.com/Sunwood-ai-labs/ai-rally-cars-cadquery)
 
-## 🎞️ The film, frame by frame
+## 🤖 Install the skill and ask
+
+```bash
+npx skills add Sunwood-ai-labs/dark-studio-xray-making-film
+```
+
+The installer asks which agent and which folder to use. To copy it by hand, clone this repository and copy one folder. It works on its own.
+
+```bash
+cp -r skills/dark-studio-xray-making-film ~/.claude/skills/     # Claude Code
+cp -r skills/dark-studio-xray-making-film ~/.codex/skills/      # Codex
+```
+
+Then ask your agent, in a folder that holds the design:
+
+> Make a Dark Studio X-ray making film from this design history.
+
+If the design has not started yet, ask for the record first:
+
+> We are about to design this. Save every version so that we can make a Dark Studio X-ray film later.
+
+## 🧭 What the skill does
+
+| Step | What the agent does | What you get |
+|---|---|---|
+| 1. Record | Finds the saved versions, or sets up saving before work starts | A list of versions with part counts and reasons |
+| 2. Story | Picks two or three real failures and orders the scenes | A scene table with seconds and headlines |
+| 3. Look | Applies the values of light, glass, colour, words and camera | Settings for the subject |
+| 4. Stills | Draws two pictures per scene and fixes what does not read | A sheet to approve before the long render |
+| 5. Render | Times a few frames, then renders in jobs that can be resumed | All frames |
+| 6. Words and sound | Adds captions, effects timed from the scene table, and music | The assembled MP4 |
+| 7. Check | Counts frames and compares every number with the record | A film, and a list of what is an effect |
+
+**You need** Blender 4.5, ffmpeg, Python and a design with saved versions: numbered files, commits or exports. With only a finished model the agent can make an assembly film, and it will tell you that the making cannot be shown. The full instructions are in [SKILL.md](skills/dark-studio-xray-making-film/SKILL.md).
+
+## 🌑 The style: Dark Studio X-ray
+
+**One subject floats in an almost black space, thin lines of light draw its shape, and each scene carries one short sentence.**
+
+| Lines of light draw the shape | Colour marks what changed | One sentence, no boxes | Glass shows what is inside |
+|---|---|---|---|
+| ![Light runs along a car in the dark](docs/media/look-light.jpg) | ![A glass car whose failed floor glows red](docs/media/look-colour.jpg) | ![A single line of text with empty space around it](docs/media/look-words.jpg) | ![The drive shaft inside a glass car](docs/media/look-glass.jpg) |
+
+[Chapter 0](playbook/en/0-look.md) gives eight rules, their reasons and the signs that one is broken. [prompts/look.md](prompts/look.md) is a brief you can hand to an AI agent as it is.
+
+## 🎞️ Showcase: one film, frame by frame
 
 All 23 scenes of the KAGARI 86 film: 1920×1080, 30 frames per second, 3,648 frames, 121.6 seconds.
 
@@ -78,18 +87,37 @@ All 23 scenes of the KAGARI 86 film: 1920×1080, 30 frames per second, 3,648 fra
 - From 0:14.2 to 1:02.5 the camera follows one unbroken path. Its points are in `CAM` in [one_opus.py](film/one_opus.py).
 - The background turns white only when the 480 parts come together.
 
-## 🧰 Tools
+## 🎬 Showcase: the film with notes
 
-| Job | Tool |
-|---|---|
-| Design and record every version | CadQuery 2.8, [kit/rallykit.py](kit/rallykit.py) |
-| Draw the frames | Blender 4.5 Cycles, 24 samples per frame plus denoising |
-| Add the words | Python 3.12, Pillow, the Kaisei Decol typeface |
-| Sound effects | Calculated with NumPy and SciPy |
-| Music | Lyria 4 |
-| Assemble the film | ffmpeg |
+[Play the film with notes](https://sunwood-ai-labs.github.io/dark-studio-xray-making-film/?lang=en). The notes change with each scene and link to the code. You can also compare the four attempts and take one scene apart into picture, words, effects and music.
 
-## ▶️ Run it
+<img src="assets/readme/demo-desktop.png" alt="The demo on a desktop: the film plays beside a note about the scene where the floor glows red" width="100%">
+
+<img src="assets/readme/demo-mobile.png" alt="The same film and notes on a phone" width="320">
+
+## 🔁 Showcase: how the style was found
+
+| First, 54.5 s | Second, 61.7 s | Third, 138.8 s | Fourth, 121.6 s |
+|---|---|---|---|
+| ![First film with caption bars and an inset window](docs/media/v1.jpg) | ![Second film in a bright studio](docs/media/v2.jpg) | ![Third film explaining the process](docs/media/v3.jpg) | ![Fourth film: a glass car with a red floor](docs/media/v4.jpg) |
+| It looked like a report | It introduced a finished product | The process was clear, but long and uneven | The making in one dark room, one camera path, failures included |
+
+[Chapter 2](playbook/en/2-story.md) explains what was wrong each time and what changed.
+
+## 📖 The playbook inside the skill
+
+The agent reads these chapters step by step. They are written for people too.
+
+0. [Put the look into words](playbook/en/0-look.md): eight rules you can check
+1. [Record the work](playbook/en/1-record.md): what to save for every version
+2. [Build the story](playbook/en/2-story.md): scene order, choosing failures, short headlines
+3. [Make the picture](playbook/en/3-picture.md): light, x-rays, failures, camera, moving parts
+4. [Words and sound](playbook/en/4-words-and-sound.md): captions on top, calculated effects, asking for music
+5. [Render and check](playbook/en/5-render-and-check.md): stills first, short jobs, hunting for flicker
+
+## ▶️ Render the showcase films
+
+The code behind the three films is a starting point for your own subject.
 
 You need [uv](https://docs.astral.sh/uv/), Blender 4.5, an NVIDIA RTX GPU and ffmpeg. On Windows, use Git Bash.
 
@@ -107,30 +135,32 @@ bash build.sh opus ../kagari.mp4 music/kagari86.wav 0.3
 
 In the code, KAGARI is `opus`, HITOKOBU is `sonnet` and KIRISAME is `glm`. [film/README.md](film/README.md) explains each file.
 
-## 🤖 Use it as a skill
+## 🧰 Tools
 
-[skills/dark-studio-xray-making-film](skills/dark-studio-xray-making-film/SKILL.md) lets an AI agent make films in the same style. It includes the actual values for the room, light, x-ray, words, camera and sound. It carries every chapter of the playbook and the briefs, so copying the folder is enough.
-
-```bash
-cp -r skills/dark-studio-xray-making-film ~/.claude/skills/     # Claude Code
-cp -r skills/dark-studio-xray-making-film ~/.codex/skills/      # Codex
-```
-
-Then ask: "Make a Dark Studio X-ray making film from this design history." The agent looks for saved versions, builds the story, and shows stills before it renders the film.
+| Job | Tool |
+|---|---|
+| Design and record every version | CadQuery 2.8, [kit/rallykit.py](kit/rallykit.py) |
+| Draw the frames | Blender 4.5 Cycles, 24 samples per frame plus denoising |
+| Add the words | Python 3.12, Pillow, the Kaisei Decol typeface |
+| Sound effects | Calculated with NumPy and SciPy |
+| Music | Lyria 4 |
+| Assemble the film | ffmpeg |
 
 ## 📁 Repository layout
 
 ```text
-playbook/   the method, in English and Japanese
-film/       the code behind the three films: scenes, words, sound, assembly
+skills/     the agent skill: SKILL.md and its references
+playbook/   the source of the references, in English and Japanese
+film/       code of the showcase films: scenes, words, sound, assembly
 kit/        the tool that saves every version
-skills/     an agent skill with the whole playbook inside
 prompts/    briefs for the look and the music
-docs/       the demo on GitHub Pages
+docs/       the showcase page on GitHub Pages
 ```
 
 ## 📐 What was checked
 
+- `npx skills add` was run in an empty project for Claude Code. It found the one skill and copied all of its files.
+- The three films came first and the skill was written from them. It has not yet been used to make a film of another subject.
 - The code in `film/` drew stills of all three cars in this layout, and they match the same moments in the published films. The films have not been rendered again from start to finish in this layout.
 - An automatic check fails if the times and frame counts above, or the playbook inside the skill, drift from the code.
 - It was run on Windows 11 with an NVIDIA GPU. Other systems are untested.

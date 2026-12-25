@@ -1,6 +1,6 @@
 # Contributing
 
-Issues and pull requests are welcome in English or Japanese.
+Issues and pull requests are welcome in English or Japanese. The skill in `skills/dark-studio-xray-making-film/` is the product. The playbook, the film code and the demo support it.
 
 Run what CI runs:
 

@@ -1,7 +1,7 @@
 [project]
 name = "dark-studio-xray-making-film"
 version = "1.0.0"
-description = "How the making films of three AI-designed rally cars were made: look, story, camera, sound and the code"
+description = "Agent skill that turns the saved history of a design into a Dark Studio X-ray making film in Blender, with a showcase of three films and their code"
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
 license = "MIT"
