@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+/cars/
+/download/
+/film/fr/
+/film/seg/
+/film/log/
+/film/test/
+/film/music/
+*.mp4
+!docs/media/*.mp4
