@@ -96,6 +96,15 @@ All 23 scenes of the KAGARI 86 film: 1920×1080, 30 frames per second, 3,648 fra
 
 <p align="center"><img src="assets/readme/demo-mobile.png" alt="The same film and notes on a phone" width="300"></p>
 
+## 📣 Showcase: the posts on X
+
+The KAGARI 86 film was posted on X with the story behind it. Each picture is a scene from the films and opens the post, in Japanese.
+
+| | | |
+|---|---|---|
+| [![The whole film, 2 minutes with sound](docs/media/frames/21-asm.jpg)](https://x.com/hAru_mAki_ch/status/2136358123023806469)<br>[The whole film, 2 minutes with sound](https://x.com/hAru_mAki_ch/status/2136358123023806469) | [![The pictures the AI saved on the way](docs/media/frames/04-b02.jpg)](https://x.com/hAru_mAki_ch/status/2136358126396018834)<br>[The pictures the AI saved on the way](https://x.com/hAru_mAki_ch/status/2136358126396018834) | [![Four lamps that hung in mid-air](docs/media/frames/16-f3.jpg)](https://x.com/hAru_mAki_ch/status/2136358129369833696)<br>[Four lamps that hung in mid-air](https://x.com/hAru_mAki_ch/status/2136358129369833696) |
+| [![Why four-wheel drive was dropped](docs/media/frames/17-rethink.jpg)](https://x.com/hAru_mAki_ch/status/2136358131898950132)<br>[Why four-wheel drive was dropped](https://x.com/hAru_mAki_ch/status/2136358131898950132) | [![The first film and the final one](docs/media/v1.jpg)](https://x.com/hAru_mAki_ch/status/2136358140295909694)<br>[The first film and the final one](https://x.com/hAru_mAki_ch/status/2136358140295909694) | [![Five things to save for a film like this](docs/media/frames/03-code.jpg)](https://x.com/hAru_mAki_ch/status/2136358142934159633)<br>[Five things to save for a film like this](https://x.com/hAru_mAki_ch/status/2136358142934159633) |
+
 ## 🔁 Showcase: how the style was found
 
 | | |
