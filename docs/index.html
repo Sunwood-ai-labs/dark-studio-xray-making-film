@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>メイキング動画の作り方</title>
+<meta name="description" content="設計の途中を残し、光を当て、1本の映像にする。実際の動画を再生しながら、場面ごとの作り方とコードを読めます。">
+<meta property="og:title" content="メイキング動画の作り方 / Making Film Playbook">
+<meta property="og:description" content="Record a design while it is being made, then turn the record into a film.">
+<meta property="og:image" content="https://sunwood-ai-labs.github.io/making-film-playbook/media/social.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050607">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/kaisei.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip"></a>
+<header>
+  <a href="#top" data-t="brand"></a>
+  <nav><a id="lang" href="?lang=en"></a><a href="https://github.com/Sunwood-ai-labs/making-film-playbook">GitHub</a></nav>
+</header>
+<main id="main">
+<section id="top">
+  <video id="hero" src="media/hero.mp4" poster="media/hero.jpg" muted loop playsinline autoplay preload="auto" aria-hidden="true"></video>
+  <div>
+    <h1 data-t="h1"></h1>
+    <p data-t="lead"></p>
+    <a class="go" href="#film" data-t="go"></a>
+  </div>
+</section>
+
+<section id="versions">
+  <h2 data-t="vh"></h2>
+  <p class="sub" data-t="vp"></p>
+  <div class="stage"><video id="vv" muted loop playsinline preload="metadata"></video></div>
+  <div id="vtabs" role="group"></div>
+  <p id="vnote" aria-live="polite"></p>
+</section>
+
+<section id="look">
+  <h2 data-t="kh"></h2>
+  <p class="sub" data-t="kp"></p>
+  <div id="rules"></div>
+  <p><a id="lookmore" data-t="ka"></a></p>
+</section>
+
+<section id="film">
+  <h2 data-t="fh"></h2>
+  <p class="sub" data-t="fp"></p>
+  <div class="watch">
+    <div>
+      <div class="stage"><video id="fv" src="media/kagari.mp4" poster="media/kagari.jpg" playsinline controls preload="metadata"></video></div>
+      <div id="bar" role="group"></div>
+    </div>
+    <article id="note" aria-live="polite"><h3></h3><p class="see"></p><p class="how"></p><a></a></article>
+  </div>
+</section>
+
+<section id="layers">
+  <h2 data-t="lh"></h2>
+  <p class="sub" data-t="lp"></p>
+  <div class="stage"><video id="raw" src="media/floor-raw.mp4" poster="media/floor-raw.jpg" muted loop playsinline preload="metadata"></video><video id="words" muted loop playsinline preload="metadata" aria-hidden="true"></video></div>
+  <div id="peel"><button id="lplay" class="go"></button><label><input type="checkbox" id="kw"><span data-t="kw"></span></label><label><input type="checkbox" id="kf"><span data-t="kf"></span></label><label><input type="checkbox" id="km"><span data-t="km"></span></label></div>
+</section>
+
+<section id="cars">
+  <h2 data-t="ph"></h2>
+  <p class="sub" data-t="pp"></p>
+  <div class="stage"><video id="cv" playsinline controls preload="none"></video></div>
+  <div id="ctabs" role="group"></div>
+  <p><a id="cad" data-t="cad"></a></p>
+  <div class="pair">
+    <p data-t="pj"></p>
+    <pre><code>("b04", "b", 2.0, dict(cp=4)),
+("f1", "f", 5.2, dict(a=4, b=5, red="^Floor_pan$")),
+("b05", "b", 2.0, dict(cp=5, skip="^Floor_pan$")),</code></pre>
+  </div>
+</section>
+
+<section id="read">
+  <h2 data-t="rh"></h2>
+  <ol id="chapters"></ol>
+  <p data-t="rp"></p>
+  <pre><code>git clone https://github.com/Sunwood-ai-labs/making-film-playbook
+cd making-film-playbook
+uv sync
+uv run python film/get.py kagari86
+cd film && blender -b -P one.py -- opus still f1:1.8</code></pre>
+</section>
+</main>
+<footer><p data-t="foot"></p><p><a href="https://github.com/Sunwood-ai-labs/ai-rally-cars-cadquery" data-t="cars"></a></p></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
