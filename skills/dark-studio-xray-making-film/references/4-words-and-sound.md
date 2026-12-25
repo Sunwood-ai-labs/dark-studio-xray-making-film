@@ -2,7 +2,7 @@
 
 ## Add the words last
 
-Blender draws no text. Captions go on top of finished frames ([one_titles.py](https://github.com/Sunwood-ai-labs/making-film-playbook/blob/main/film/one_titles.py)). You can reword a line or make another language without drawing a single frame again.
+Blender draws no text. Captions go on top of finished frames ([one_titles.py](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/blob/main/film/one_titles.py)). You can reword a line or make another language without drawing a single frame again.
 
 - One typeface. Kaisei Decol sets the Japanese, the Latin letters and the numbers.
 - No boxes and no bars. A soft blurred shadow darkens only what is right behind the letters.
@@ -11,7 +11,7 @@ Blender draws no text. Captions go on top of finished frames ([one_titles.py](ht
 
 ## Calculate the sound effects
 
-[sfx_one.py](https://github.com/Sunwood-ai-labs/making-film-playbook/blob/main/film/sfx_one.py) works out when each sound plays from the table of scene lengths. The picture uses the same table, so they stay together.
+[sfx_one.py](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/blob/main/film/sfx_one.py) works out when each sound plays from the table of scene lengths. The picture uses the same table, so they stay together.
 
 | Event | Sound |
 |---|---|

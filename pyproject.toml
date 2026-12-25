@@ -1,5 +1,5 @@
 [project]
-name = "making-film-playbook"
+name = "dark-studio-xray-making-film"
 version = "1.0.0"
 description = "How the making films of three AI-designed rally cars were made: look, story, camera, sound and the code"
 readme = "README.md"

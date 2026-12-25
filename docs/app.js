@@ -47,7 +47,7 @@ rules.forEach(([name, words]) => {
   f.append(Object.assign(new Image(1280, 720), {src: `media/look-${name}.jpg`, alt: "", loading: "lazy"}), c)
   $("#rules").append(f)
 })
-$("#lookmore").href = `https://github.com/Sunwood-ai-labs/making-film-playbook/blob/main/playbook/${L}/0-look.md`
+$("#lookmore").href = `https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/blob/main/playbook/${L}/0-look.md`
 
 // The film with notes
 const film = $("#fv")
@@ -145,7 +145,7 @@ car(1)
 $("#cad").href = `${CAD}?lang=${L}`
 chapters.forEach(([file, words]) => {
   const li = document.createElement("li"), a = document.createElement("a")
-  a.href = `https://github.com/Sunwood-ai-labs/making-film-playbook/blob/main/playbook/${L}/${file}.md`
+  a.href = `https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/blob/main/playbook/${L}/${file}.md`
   a.append(Object.assign(document.createElement("b"), {textContent: words[L][0]}), Object.assign(document.createElement("span"), {textContent: words[L][1]}))
   li.append(a)
   $("#chapters").append(li)

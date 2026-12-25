@@ -12,7 +12,7 @@ The material for a making film exists only while the thing is being made. Set up
 | A one-line note and the time | Headlines, part count and elapsed time |
 | Measured numbers | Evidence for every number on screen |
 
-`checkpoint` in [kit/rallykit.py](https://github.com/Sunwood-ai-labs/making-film-playbook/blob/main/kit/rallykit.py) saves all of this in a numbered folder such as `checkpoints/001/`, together with the code at that moment and preview pictures.
+`checkpoint` in [kit/rallykit.py](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/blob/main/kit/rallykit.py) saves all of this in a numbered folder such as `checkpoints/001/`, together with the code at that moment and preview pictures.
 
 ```python
 P = [part("Floor_pan", "chassis", 2, "#2a2d31", floor, "metal"), ...]   # name, group, stage, colour, shape, material

@@ -9,8 +9,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "skills/dark-studio-xray-making-film/references"
-WEB = "https://github.com/Sunwood-ai-labs/making-film-playbook/blob/main/"
-RAW = "https://raw.githubusercontent.com/Sunwood-ai-labs/making-film-playbook/main/"
+WEB = "https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/blob/main/"
+RAW = "https://raw.githubusercontent.com/Sunwood-ai-labs/dark-studio-xray-making-film/main/"
 sources = sorted((ROOT / "playbook/en").glob("*.md")) + [ROOT / "prompts/look.md", ROOT / "prompts/kagari-music.md"]
 names = {p.name for p in sources}
 

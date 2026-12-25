@@ -3,7 +3,7 @@ revision = 3
 requires-python = "==3.12.*"
 
 [[package]]
-name = "making-film-playbook"
+name = "dark-studio-xray-making-film"
 version = "1.0.0"
 source = { virtual = "." }
 dependencies = [

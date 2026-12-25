@@ -1,6 +1,6 @@
 # 3. Make the picture
 
-The code behind the three films is in [film/](https://github.com/Sunwood-ai-labs/making-film-playbook/blob/main/film/README.md). The room and lights are in [studio.py](https://github.com/Sunwood-ai-labs/making-film-playbook/blob/main/film/studio.py), added parts and failures in [story.py](https://github.com/Sunwood-ai-labs/making-film-playbook/blob/main/film/story.py), the camera path in [one.py](https://github.com/Sunwood-ai-labs/making-film-playbook/blob/main/film/one.py) and moving parts in [rig.py](https://github.com/Sunwood-ai-labs/making-film-playbook/blob/main/film/rig.py).
+The code behind the three films is in [film/](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/blob/main/film/README.md). The room and lights are in [studio.py](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/blob/main/film/studio.py), added parts and failures in [story.py](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/blob/main/film/story.py), the camera path in [one.py](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/blob/main/film/one.py) and moving parts in [rig.py](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/blob/main/film/rig.py).
 
 ## Make the room disappear
 
@@ -16,7 +16,7 @@ Compare with the version before and lower the new parts from above. They glow in
 
 Replace the surface with thin glass whose edges shine when seen at an angle. Switch with a moving plane, so the change follows the plane through the object. A bright line where the plane cuts the object looks like slicing.
 
-![A scan plane turns the car body to glass](https://raw.githubusercontent.com/Sunwood-ai-labs/making-film-playbook/main/playbook/img/scan.jpg)
+![A scan plane turns the car body to glass](https://raw.githubusercontent.com/Sunwood-ai-labs/dark-studio-xray-making-film/main/playbook/img/scan.jpg)
 
 ## Show a failure
 
@@ -25,7 +25,7 @@ Replace the surface with thin glass whose edges shine when seen at an angle. Swi
 3. The corrected part comes down, glowing in the accent colour
 4. Everything returns to its own colour
 
-![The car turns to glass and only the floor glows red](https://raw.githubusercontent.com/Sunwood-ai-labs/making-film-playbook/main/playbook/img/fail.jpg)
+![The car turns to glass and only the floor glows red](https://raw.githubusercontent.com/Sunwood-ai-labs/dark-studio-xray-making-film/main/playbook/img/fail.jpg)
 
 ## Never stop the camera
 
@@ -37,7 +37,7 @@ All the making scenes share one camera path. If every scene starts from a new po
 - Add motion blur.
 - A smooth shaft does not look as if it is turning. The KAGARI film adds streaks of light to its shafts. They are an effect, not part of the design, and the description says so.
 
-![Streaks of light show that the shaft is turning](https://raw.githubusercontent.com/Sunwood-ai-labs/making-film-playbook/main/playbook/img/shaft.jpg)
+![Streaks of light show that the shaft is turning](https://raw.githubusercontent.com/Sunwood-ai-labs/dark-studio-xray-making-film/main/playbook/img/shaft.jpg)
 
 ## Bring every subject to the same size
 

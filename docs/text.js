@@ -1,4 +1,4 @@
-const own = "https://github.com/Sunwood-ai-labs/making-film-playbook/blob/main/"
+const own = "https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/blob/main/"
 
 // start second in the film, link, then per language: title, what you see, how it is made
 export const notes = [

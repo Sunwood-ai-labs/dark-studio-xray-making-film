@@ -11,7 +11,7 @@
 
 The picture of the second film and the story of the third. Neither was enough alone.
 
-![A failure in the fourth film. The car turns to glass and only the floor glows red](https://raw.githubusercontent.com/Sunwood-ai-labs/making-film-playbook/main/playbook/img/fail.jpg)
+![A failure in the fourth film. The car turns to glass and only the floor glows red](https://raw.githubusercontent.com/Sunwood-ai-labs/dark-studio-xray-making-film/main/playbook/img/fail.jpg)
 
 ## The order of scenes
 

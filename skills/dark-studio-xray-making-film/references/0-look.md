@@ -4,7 +4,7 @@
 
 We reached this look after four films and call it **Dark Studio X-ray**. "Make it cool" or "in the style of X" brings a different picture to everyone's mind. The eight rules below describe one picture, and you can check a finished frame against them.
 
-![Lines of light draw the shape of a car in the dark](https://raw.githubusercontent.com/Sunwood-ai-labs/making-film-playbook/main/docs/media/look-light.jpg)
+![Lines of light draw the shape of a car in the dark](https://raw.githubusercontent.com/Sunwood-ai-labs/dark-studio-xray-making-film/main/docs/media/look-light.jpg)
 
 ## Eight rules
 
@@ -19,7 +19,7 @@ We reached this look after four films and call it **Dark Studio X-ray**. "Make i
 | 7 | Show hidden parts through the subject | No need to cut to a diagram or an inset window | A plane passes and leaves thin glass with bright edges |
 | 8 | Sound follows movement | Landings and impacts gain weight | Effect times are calculated from the scene lengths |
 
-![One sentence, with empty space around it](https://raw.githubusercontent.com/Sunwood-ai-labs/making-film-playbook/main/docs/media/look-words.jpg)
+![One sentence, with empty space around it](https://raw.githubusercontent.com/Sunwood-ai-labs/dark-studio-xray-making-film/main/docs/media/look-words.jpg)
 
 All three films switch to white once, when every part comes together, because scattered dark parts need a visible outline. That is the only exception.
 

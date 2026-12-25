@@ -6,15 +6,15 @@
 
 設計の途中を残し、その記録を1本のメイキング動画にする手引きです。架空のラリーカー3台の動画を例に、見た目の決まり、場面の組み方、使ったコードまで公開しています。
 
-[![CI status](https://github.com/Sunwood-ai-labs/making-film-playbook/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sunwood-ai-labs/making-film-playbook/actions/workflows/ci.yml) [![Latest release](https://img.shields.io/github/v/release/Sunwood-ai-labs/making-film-playbook)](https://github.com/Sunwood-ai-labs/making-film-playbook/releases/latest) [![MIT license](https://img.shields.io/github/license/Sunwood-ai-labs/making-film-playbook)](https://github.com/Sunwood-ai-labs/making-film-playbook/blob/main/LICENSE)
+[![CI status](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/actions/workflows/ci.yml) [![Latest release](https://img.shields.io/github/v/release/Sunwood-ai-labs/dark-studio-xray-making-film)](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/releases/latest) [![MIT license](https://img.shields.io/github/license/Sunwood-ai-labs/dark-studio-xray-making-film)](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/blob/main/LICENSE)
 
-[![English README](https://img.shields.io/badge/README-English-b3202c)](README.md) [![日本語 README](https://img.shields.io/badge/README-日本語-b3202c)](README.ja.md) [![デモ](https://img.shields.io/badge/Live-解説つき動画-e0902f)](https://sunwood-ai-labs.github.io/making-film-playbook/?lang=ja)
+[![English README](https://img.shields.io/badge/README-English-b3202c)](README.md) [![日本語 README](https://img.shields.io/badge/README-日本語-b3202c)](README.ja.md) [![デモ](https://img.shields.io/badge/Live-解説つき動画-e0902f)](https://sunwood-ai-labs.github.io/dark-studio-xray-making-film/?lang=ja)
 
 </div>
 
 ## 🎬 デモ
 
-[解説つきで動画を見る](https://sunwood-ai-labs.github.io/making-film-playbook/?lang=ja)。再生に合わせて、いまの場面の作り方とコードへのリンクが切り替わります。4回の作り直しの見比べと、1つの場面を画・文字・効果音・曲に分けて聴き比べることもできます。
+[解説つきで動画を見る](https://sunwood-ai-labs.github.io/dark-studio-xray-making-film/?lang=ja)。再生に合わせて、いまの場面の作り方とコードへのリンクが切り替わります。4回の作り直しの見比べと、1つの場面を画・文字・効果音・曲に分けて聴き比べることもできます。
 
 <img src="assets/readme/demo-desktop.ja.png" alt="パソコンで開いたデモ。床が赤く光る場面の動画と、その作り方が並ぶ" width="100%">
 
@@ -94,8 +94,8 @@ KAGARI 86の全23場面です。1920×1080、毎秒30コマ、合計3,648コマ�
 [uv](https://docs.astral.sh/uv/)、Blender 4.5、NVIDIA RTXのGPU、ffmpegが必要です。Windowsでは Git Bash を使います。
 
 ```bash
-git clone https://github.com/Sunwood-ai-labs/making-film-playbook
-cd making-film-playbook
+git clone https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film
+cd dark-studio-xray-making-film
 uv sync
 export BLENDER=/path/to/blender PY=$PWD/.venv/Scripts/python.exe   # Linuxでは .venv/bin/python
 $PY film/get.py kagari86          # 途中の版と曲を取ってくる（約420MB）

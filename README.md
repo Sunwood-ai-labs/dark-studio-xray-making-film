@@ -6,15 +6,15 @@
 
 How to record a design while it is being made and turn that record into a film. The samples are the films of three fictional rally cars, with the rules of the look, the scene order and the code that made them.
 
-[![CI status](https://github.com/Sunwood-ai-labs/making-film-playbook/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sunwood-ai-labs/making-film-playbook/actions/workflows/ci.yml) [![Latest release](https://img.shields.io/github/v/release/Sunwood-ai-labs/making-film-playbook)](https://github.com/Sunwood-ai-labs/making-film-playbook/releases/latest) [![MIT license](https://img.shields.io/github/license/Sunwood-ai-labs/making-film-playbook)](https://github.com/Sunwood-ai-labs/making-film-playbook/blob/main/LICENSE)
+[![CI status](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/actions/workflows/ci.yml) [![Latest release](https://img.shields.io/github/v/release/Sunwood-ai-labs/dark-studio-xray-making-film)](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/releases/latest) [![MIT license](https://img.shields.io/github/license/Sunwood-ai-labs/dark-studio-xray-making-film)](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/blob/main/LICENSE)
 
-[![English README](https://img.shields.io/badge/README-English-b3202c)](README.md) [![日本語 README](https://img.shields.io/badge/README-日本語-b3202c)](README.ja.md) [![Live demo](https://img.shields.io/badge/Live-Film%20with%20notes-e0902f)](https://sunwood-ai-labs.github.io/making-film-playbook/?lang=en)
+[![English README](https://img.shields.io/badge/README-English-b3202c)](README.md) [![日本語 README](https://img.shields.io/badge/README-日本語-b3202c)](README.ja.md) [![Live demo](https://img.shields.io/badge/Live-Film%20with%20notes-e0902f)](https://sunwood-ai-labs.github.io/dark-studio-xray-making-film/?lang=en)
 
 </div>
 
 ## 🎬 Live demo
 
-[Play the film with notes](https://sunwood-ai-labs.github.io/making-film-playbook/?lang=en). The notes change with each scene and link to the code. You can also compare the four attempts and take one scene apart into picture, words, effects and music.
+[Play the film with notes](https://sunwood-ai-labs.github.io/dark-studio-xray-making-film/?lang=en). The notes change with each scene and link to the code. You can also compare the four attempts and take one scene apart into picture, words, effects and music.
 
 <img src="assets/readme/demo-desktop.png" alt="The demo on a desktop: the film plays beside a note about the scene where the floor glows red" width="100%">
 
@@ -94,8 +94,8 @@ All 23 scenes of the KAGARI 86 film: 1920×1080, 30 frames per second, 3,648 fra
 You need [uv](https://docs.astral.sh/uv/), Blender 4.5, an NVIDIA RTX GPU and ffmpeg. On Windows, use Git Bash.
 
 ```bash
-git clone https://github.com/Sunwood-ai-labs/making-film-playbook
-cd making-film-playbook
+git clone https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film
+cd dark-studio-xray-making-film
 uv sync
 export BLENDER=/path/to/blender PY=$PWD/.venv/Scripts/python.exe   # Linux: .venv/bin/python
 $PY film/get.py kagari86          # saved versions and music, about 420 MB

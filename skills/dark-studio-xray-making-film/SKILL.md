@@ -27,7 +27,7 @@ Not this style: a bright showroom, caption boxes, inset windows, arrows, badges,
 
 If a different look is wanted, keep the steps below and write a table like this one for it first.
 
-Read the reference named in each step before doing the step. The working code behind three finished films is in the repository: <https://github.com/Sunwood-ai-labs/making-film-playbook/tree/main/film>. Clone it when you need code; do not rewrite it from memory.
+Read the reference named in each step before doing the step. The working code behind three finished films is in the repository: <https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/tree/main/film>. Clone it when you need code; do not rewrite it from memory.
 
 ## 1. Find or start the record
 
