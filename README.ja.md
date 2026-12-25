@@ -103,7 +103,7 @@ KAGARI 86の動画は、制作の裏側と一緒にXへ投稿しました。画�
 | | | |
 |---|---|---|
 | [![動画の本編。音つきで約2分](docs/media/frames/21-asm.jpg)](https://x.com/hAru_mAki_ch/status/2136358123023806469)<br>[動画の本編。音つきで約2分](https://x.com/hAru_mAki_ch/status/2136358123023806469) | [![AIが途中で保存していた画像](docs/media/frames/04-b02.jpg)](https://x.com/hAru_mAki_ch/status/2136358126396018834)<br>[AIが途中で保存していた画像](https://x.com/hAru_mAki_ch/status/2136358126396018834) | [![ライト4つが宙に浮いていた失敗](docs/media/frames/16-f3.jpg)](https://x.com/hAru_mAki_ch/status/2136358129369833696)<br>[ライト4つが宙に浮いていた失敗](https://x.com/hAru_mAki_ch/status/2136358129369833696) |
-| [![四輪駆動をやめた理由](docs/media/frames/17-rethink.jpg)](https://x.com/hAru_mAki_ch/status/2136358131898950132)<br>[四輪駆動をやめた理由](https://x.com/hAru_mAki_ch/status/2136358131898950132) | [![最初の版と完成版の見比べ](docs/media/v1.jpg)](https://x.com/hAru_mAki_ch/status/2136358140295909694)<br>[最初の版と完成版の見比べ](https://x.com/hAru_mAki_ch/status/2136358140295909694) | [![動画にするために残しておく5つ](docs/media/frames/03-code.jpg)](https://x.com/hAru_mAki_ch/status/2136358142934159633)<br>[動画にするために残しておく5つ](https://x.com/hAru_mAki_ch/status/2136358142934159633) |
+| [![四輪駆動をやめた理由](docs/media/frames/17-rethink.jpg)](https://x.com/hAru_mAki_ch/status/2136358131898950132)<br>[四輪駆動をやめた理由](https://x.com/hAru_mAki_ch/status/2136358131898950132) | [![最初の版と完成版の見比べ](docs/media/frames/01-reveal.jpg)](https://x.com/hAru_mAki_ch/status/2136358140295909694)<br>[最初の版と完成版の見比べ](https://x.com/hAru_mAki_ch/status/2136358140295909694) | [![動画にするために残しておく5つ](docs/media/frames/03-code.jpg)](https://x.com/hAru_mAki_ch/status/2136358142934159633)<br>[動画にするために残しておく5つ](https://x.com/hAru_mAki_ch/status/2136358142934159633) |
 
 ## 🔁 ショーケース：この形になるまでの4本
 
