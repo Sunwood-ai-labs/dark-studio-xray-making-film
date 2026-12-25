@@ -1,6 +1,6 @@
 [project]
 name = "dark-studio-xray-making-film"
-version = "1.0.0"
+version = "1.1.0"
 description = "Agent skill that turns the saved history of a design into a Dark Studio X-ray making film in Blender, with a showcase of three films and their code"
 readme = "README.md"
 requires-python = ">=3.12,<3.13"

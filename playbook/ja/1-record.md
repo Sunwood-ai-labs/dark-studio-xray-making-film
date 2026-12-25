@@ -19,6 +19,21 @@ P = [part("Floor_pan", "chassis", 2, "#2a2d31", floor, "metal"), ...]   # 名前
 checkpoint(ROOT, P, "床を1枚の板に作り直した", why="車体の内側の形で切ったら、床まで削れた")
 ```
 
+## CadQuery以外で作った設計のとき
+
+版ごとに、GLB、glTF、FBX、OBJ、PLY、STL、Blenderのファイルのどれかで書き出します。1部品を1つの物体にしておきます。STEPは、先にCADソフトでGLBに変えます。コミットで残した版は、1つずつ取り出して書き出します。そのあと、同じ番号つきのフォルダに変えます。
+
+```bash
+TURN=90 blender -b --factory-startup -P kit/import_versions.py -- cars/mydesign v1.glb v2.glb v3.glb
+```
+
+[import_versions.py](../../kit/import_versions.py) は、題材を4mの大きさにそろえて地面の中央に置き、増えた・変わった・消えた部品を書き出します。その版を作った理由までは分かりません。本当のメモ、理由、時刻を、それぞれの `parts.json` に書き足します。物体が1つしかないファイルでは、光らせる部品を選べません。先に材質やつながりごとに分けておきます。
+
+| 各フォルダのファイル | 中身 |
+|---|---|
+| `mesh.npz` | `P`：三角形の角（mm）。`N`：面の向き。`I`：角ごとの部品番号 |
+| `parts.json` | `t`（時刻）、`note`、`why`、`added`、`changed`、`removed`、`parts`。部品は `name`、`group`、`stage`、`color`、`mat`、`min`、`max`、`hash` を持つ |
+
 ## 守ること
 
 - **失敗した版も残す。** KAGARI 86の床に穴があいた版、座面が170mm伸びた版、ライトが宙に浮いた版が、そのまま見せ場になりました。

@@ -15,7 +15,7 @@ export const notes = [
     ja: ["失敗は、透かして赤く", "床に穴があいた。車がガラスになり、床だけが赤い。", "失敗した版と直した版を両方読み込む。問題の部品以外をガラスに替え、赤い部品を抜き、直した部品を降ろす。"],
     en: ["Glass for the rest, red for the failure", "There is a hole in the floor. The car turns to glass and only the floor is red.", "Load the failed version and the fixed one together. Turn everything else to glass, lift the red part out and lower the corrected one."]}],
   [37.3, own + "film/one_opus.py", {
-    ja: ["カメラを、止めない", "エンジン、足回り、座席、外装。場面が変わっても、カメラは回り続ける。", "0秒目から48秒間を、1本の道でつなぐ。通る点だけを決め、行き過ぎない補間で結ぶ。"],
+    ja: ["カメラを、止めない", "エンジン、足回り、座席、外装。場面が変わっても、カメラは回り続ける。", "作る過程の48秒間（0:14から1:02まで）を、1本の道でつなぐ。通る点だけを決め、行き過ぎない補間で結ぶ。"],
     en: ["Never stop the camera", "Engine, suspension, seats, body. Scenes change, but the camera keeps moving around the car.", "One path covers 48 seconds of making. Set the points to pass and join them with an interpolation that does not overshoot."]}],
   [62.5, own + "film/rig.py", {
     ja: ["理由を、1つだけ見せる", "前輪の駆動を外す。回る軸を伝って、力が後輪へ届く。", "車輪と軸は、設計データの回転軸で回す。つるつるの軸は回って見えないので、光の筋を足した。これは映像の演出。"],
@@ -63,7 +63,7 @@ export const chapters = [
 
 export const t = {
   ja: {title: "暗闇スタジオ・透視のメイキング動画スキル", skip: "本文へ", brand: "Dark Studio X-ray", lang: "English",
-    h1: "設計の記録を、メイキング動画に", lead: "暗いスタジオで題材を透かし、部品0から完成までを1本にする、AIエージェント用スキルです。", go: "スキルを入れる", go2: "動画で見る",
+    h1: "設計の記録を、メイキング動画に", lead: "暗いスタジオで題材を透かし、部品0から完成までを1本にする、AIエージェント用スキルとショーケースです。", go: "スキルを入れる", go2: "動画で見る",
     uh: "入れて、頼む", up: "コマンドを1つ実行し、設計データのあるフォルダで頼みます。途中の版を調べ、話を組み、静止画を見せてから動画を描きます。", ask: "この設計の履歴から、暗闇スタジオ・透視スタイルのメイキング動画を作って", un: "Blender 4.5、ffmpeg、Python と、途中の版が残った設計を使います。", ua: "スキルの手順を全部読む",
     vh: "4回、作り直した", vp: "同じ車の、同じ「できていく」場面です。",
     kh: "暗闇スタジオ・透視スタイル", kp: "ほぼ黒い空間に題材だけを浮かべ、細い光の筋で形を描き、1つの場面に短い1文だけを添える。", ka: "8つの決まりと、AIに渡せる依頼文を読む",
@@ -74,7 +74,7 @@ export const t = {
     rh: "スキルに入っている手引き", rp: "ショーケースの3台の動画も、手元で描き直せます。",
     foot: "車は架空の設計です。画面の性能は計算値です。", cars: "車3台のCADコードと設計の記録（GitHub）", see: "コードを見る"},
   en: {title: "Dark Studio X-ray Making Film: an agent skill", skip: "Skip to content", brand: "Dark Studio X-ray", lang: "日本語",
-    h1: "Turn a design history into a making film", lead: "An agent skill for Blender. It lights the subject in a dark studio, turns it to glass and builds it from zero parts to the finished thing.", go: "Install the skill", go2: "See the film",
+    h1: "Turn a design history into a making film", lead: "An agent skill for Blender, and its showcase. The skill lights the subject in a dark studio, turns it to glass and builds it from zero parts to the finished thing.", go: "Install the skill", go2: "See the film",
     uh: "Install it and ask", up: "Run one command, then ask in the folder that holds the design. The agent finds the saved versions, builds the story and shows you stills before it renders.", ask: "Make a Dark Studio X-ray making film from this design history.", un: "You need Blender 4.5, ffmpeg, Python and a design with saved versions.", ua: "Read every step of the skill",
     vh: "Made four times", vp: "The same car, in the same scenes of being made.",
     kh: "The style: Dark Studio X-ray", kp: "One subject floats in an almost black space, thin lines of light draw its shape, and each scene carries one short sentence.", ka: "Read the eight rules and a brief for AI agents",

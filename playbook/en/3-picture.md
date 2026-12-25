@@ -41,6 +41,15 @@ All the making scenes share one camera path. If every scene starts from a new po
 
 ## Bring every subject to the same size
 
-The three cars are close in size, so the same lights and camera distances worked for all of them. For a subject of another size, scale it first and then place it.
+The lights, the fading floor and the camera distances are set for a subject about 4 m long. Whatever its real size, scale the longest side to 4 m, put the centre at X = 0 and Y = 0, the lowest point at Z = 0 and the front towards +X. `import_versions.py` does this. A tall subject needs the camera target and the top light raised.
+
+Draw one picture before writing any scene:
+
+```bash
+blender -b -P film/first.py -- cars/mydesign/checkpoints/003 first.jpg
+blender -b -P film/first.py -- cars/mydesign/checkpoints/002 glass.jpg "^Lid$"   # glass, with matching parts in red
+```
+
+These two and the scene code use an NVIDIA RTX GPU through OptiX. Set `DEVICE` to `CUDA`, `HIP`, `METAL`, `ONEAPI` or `CPU` for other hardware.
 
 Next: [4. Words and sound](4-words-and-sound.md)

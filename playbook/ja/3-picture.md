@@ -41,6 +41,15 @@
 
 ## 題材の大きさをそろえる
 
-3台とも車なので、同じ照明とカメラの距離がほぼそのまま使えました。大きさの違うものを撮るときは、先に同じ大きさへ直してから置きます。
+光、床の溶け方、カメラの距離は、長さ4mほどの題材に合わせてあります。実物の大きさに関係なく、一番長い辺を4mにし、中心をX=0・Y=0、一番下をZ=0、正面を+Xに向けます。`import_versions.py` がこの形にそろえます。背の高い題材では、カメラの狙いと上の光を高くします。
+
+場面を書く前に、まず1枚描きます。
+
+```bash
+blender -b -P film/first.py -- cars/mydesign/checkpoints/003 first.jpg
+blender -b -P film/first.py -- cars/mydesign/checkpoints/002 glass.jpg "^Lid$"   # 透かして、名前の合う部品を赤に
+```
+
+この2つも場面のコードも、NVIDIA RTXのGPU（OptiX）で動きます。ほかの環境では `DEVICE` に `CUDA`、`HIP`、`METAL`、`ONEAPI`、`CPU` のどれかを指定します。
 
 次：[4. 文字と音](4-words-and-sound.md)

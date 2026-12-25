@@ -5,7 +5,7 @@ html{scroll-behavior:smooth;scroll-padding-top:24px}
 body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.85 Kaisei,"Hiragino Mincho ProN","Yu Mincho",Georgia,serif}
 h1,h2,h3,p,ol,pre{margin:0;font-weight:400}
 h1,h2,h3{line-height:1.25;text-wrap:balance}
-:lang(ja) :is(h1,h2,h3,p){word-break:auto-phrase}
+:lang(ja) :is(h1,h2,h3,p,blockquote,button span){word-break:auto-phrase}
 h1{font-size:clamp(40px,6.2vw,92px)}
 h2{font-size:clamp(30px,4.2vw,58px)}
 h3{font-size:clamp(24px,2.3vw,32px)}

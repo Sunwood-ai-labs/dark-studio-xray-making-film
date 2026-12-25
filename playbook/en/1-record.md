@@ -19,6 +19,21 @@ P = [part("Floor_pan", "chassis", 2, "#2a2d31", floor, "metal"), ...]   # name, 
 checkpoint(ROOT, P, "Rebuilt the floor as one plate", why="Cutting with the inner body shape removed the floor too")
 ```
 
+## When the design was not made with CadQuery
+
+Export every version as GLB, glTF, FBX, OBJ, PLY, STL or a Blender file, with one object per part. Convert STEP files to GLB in the CAD program first. For versions kept as commits, check out each one and export it. Then turn the exports into the same numbered folders:
+
+```bash
+TURN=90 blender -b --factory-startup -P kit/import_versions.py -- cars/mydesign v1.glb v2.glb v3.glb
+```
+
+[import_versions.py](../../kit/import_versions.py) scales the subject to 4 m, puts it on the ground at the centre and lists what was added, changed and removed. It cannot know why a version was made: write the real note, reason and time into each `parts.json`. If the file has only one object, there are no parts to light up. Split it by material or by loose parts first.
+
+| File in each folder | Contents |
+|---|---|
+| `mesh.npz` | `P`: triangle corners in millimetres. `N`: normals. `I`: the part number of every corner |
+| `parts.json` | `t` (time), `note`, `why`, `added`, `changed`, `removed`, and `parts`, each with `name`, `group`, `stage`, `color`, `mat`, `min`, `max` and `hash` |
+
 ## Rules
 
 - **Keep the failures.** In the KAGARI 86 film, the floor with a hole, the seat that was 170 mm too long and the lamps that hung in mid-air became the strongest scenes.

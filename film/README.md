@@ -37,6 +37,7 @@ PY=../.venv/Scripts/python.exe bash build.sh opus ../kagari.mp4 music/kagari86.w
 
 | File | Role | 役割 |
 |---|---|---|
+| `first.py` | First still of any subject, solid or as glass | どんな題材でも、最初の1枚を描く |
 | `get.py` | Downloads the saved versions and music | 途中の版と曲を取ってくる |
 | `studio.py` | Loads a saved shape into a Blender studio | 保存した形をスタジオに置く |
 | `rig.py`, `rig2.py` | Moves wheels, steering, suspension and engine around the designed axes | 設計した軸で可動部を動かす |

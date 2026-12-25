@@ -25,6 +25,8 @@ The picture of the second film and the story of the third. Neither was enough al
 8. **Every part becomes one object.**
 9. **Go to the user's place, and end on the name.**
 
+If the subject has no cabin, no code or no review rounds, leave those scenes out or use what the record does have: sketches or dimensions for the lines, and the hand, desk or room of the user for the last place.
+
 ## Choosing failures
 
 - Choose the ones people can see: a hole, a seat that is too long, lamps in mid-air.

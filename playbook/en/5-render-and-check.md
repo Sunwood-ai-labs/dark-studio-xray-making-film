@@ -4,7 +4,8 @@
 
 ```bash
 cd film
-blender -b -P one.py -- opus still f1:1.8 b06:0.8
+blender -b -P one.py -- opus still f1:1.8 b06:0.8       # the picture: test/o_opus_f1_1.8.jpg
+python one_titles.py opus still f1:1.8 b06:0.8         # the same with words: test/q_f1_1.8.jpg
 ```
 
 List `scene:second` to draw only those moments. Draw two per scene, put them side by side and look for:

@@ -4,7 +4,8 @@
 
 ```bash
 cd film
-blender -b -P one.py -- opus still f1:1.8 b06:0.8
+blender -b -P one.py -- opus still f1:1.8 b06:0.8       # 画だけ：test/o_opus_f1_1.8.jpg
+python one_titles.py opus still f1:1.8 b06:0.8         # 文字を重ねた画：test/q_f1_1.8.jpg
 ```
 
 `場面:秒` を並べると、その瞬間だけを描きます。1場面から2枚ずつ描いて並べ、次を見ます。
