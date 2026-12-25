@@ -1,0 +1,142 @@
+<div align="center">
+
+<img src="assets/readme/header.ja.png" alt="ガラスのように透けた車の床だけが赤く光る場面と、「メイキング動画の作り方」の文字" width="100%">
+
+# Making Film Playbook
+
+設計の途中を残し、その記録を1本のメイキング動画にする手引きです。架空のラリーカー3台の動画を例に、見た目の決まり、場面の組み方、使ったコードまで公開しています。
+
+[![CI status](https://github.com/Sunwood-ai-labs/making-film-playbook/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sunwood-ai-labs/making-film-playbook/actions/workflows/ci.yml) [![Latest release](https://img.shields.io/github/v/release/Sunwood-ai-labs/making-film-playbook)](https://github.com/Sunwood-ai-labs/making-film-playbook/releases/latest) [![MIT license](https://img.shields.io/github/license/Sunwood-ai-labs/making-film-playbook)](https://github.com/Sunwood-ai-labs/making-film-playbook/blob/main/LICENSE)
+
+[![English README](https://img.shields.io/badge/README-English-b3202c)](README.md) [![日本語 README](https://img.shields.io/badge/README-日本語-b3202c)](README.ja.md) [![デモ](https://img.shields.io/badge/Live-解説つき動画-e0902f)](https://sunwood-ai-labs.github.io/making-film-playbook/?lang=ja)
+
+</div>
+
+## 🎬 デモ
+
+[解説つきで動画を見る](https://sunwood-ai-labs.github.io/making-film-playbook/?lang=ja)。再生に合わせて、いまの場面の作り方とコードへのリンクが切り替わります。4回の作り直しの見比べと、1つの場面を画・文字・効果音・曲に分けて聴き比べることもできます。
+
+<img src="assets/readme/demo-desktop.ja.png" alt="パソコンで開いたデモ。床が赤く光る場面の動画と、その作り方が並ぶ" width="100%">
+
+<img src="assets/readme/demo-mobile.ja.png" alt="スマホで開いた同じ動画と作り方" width="320">
+
+## 🔁 4回、作り直した
+
+| 1本目 54.5秒 | 2本目 61.7秒 | 3本目 138.8秒 | 4本目 121.6秒 |
+|---|---|---|---|
+| ![説明の帯と小窓がある1本目](docs/media/v1.jpg) | ![明るいスタジオの2本目](docs/media/v2.jpg) | ![過程を説明する3本目](docs/media/v3.jpg) | ![透けた車の床だけが赤い4本目](docs/media/v4.jpg) |
+| 資料に見えた | 完成品の紹介に見えた | 過程は伝わるが、長くて画がそろわない | 作る過程は暗い部屋で、カメラを止めずに。失敗も見せる |
+
+毎回何が問題で、何を変えたかは [2章](playbook/ja/2-story.md) にあります。
+
+## 🌑 この見た目を、言葉にすると
+
+**ほぼ黒い空間に題材だけを浮かべ、細い光の筋で形を描き、1つの場面に短い1文だけを添える。**
+
+| 光の筋で形を描く | 変わった所だけ色を付ける | 1文だけ。箱は置かない | 透かして中を見せる |
+|---|---|---|---|
+| ![暗闇で光が車体をなぞる](docs/media/look-light.jpg) | ![透けた車の、失敗した床だけが赤い](docs/media/look-colour.jpg) | ![広く空けた画面に1文だけ](docs/media/look-words.jpg) | ![透けた車の中の駆動軸](docs/media/look-glass.jpg) |
+
+8つの決まりとその理由、外れたときの見分け方を [0章](playbook/ja/0-look.md) にまとめました。AIにそのまま渡せる依頼文は [prompts/look.md](prompts/look.md) です。
+
+## 📖 手引き
+
+0. [この見た目を、言葉にする](playbook/ja/0-look.md)：画を見て確かめられる8つの決まり
+1. [途中を残す](playbook/ja/1-record.md)：版ごとに何を保存しておくか
+2. [話を組む](playbook/ja/2-story.md)：場面の順番、失敗の選び方、見出しの短さ
+3. [画を作る](playbook/ja/3-picture.md)：光、透視、失敗、カメラ、動く部品
+4. [文字と音](playbook/ja/4-words-and-sound.md)：あとから重ねる文字、計算で作る効果音、曲の頼み方
+5. [描いて、確かめる](playbook/ja/5-render-and-check.md)：静止画から始め、分けて描き、ちらつきを探す
+
+## 🏁 サンプルはラリーカー3台
+
+| KAGARI 86 | HITOKOBU DR41 | KIRISAME 13 |
+|---|---|---|
+| [![KAGARI 86の動画を見る](docs/media/kagari.jpg)](https://sunwood-ai-labs.github.io/ai-rally-cars-cadquery/media/kagari86-making.mp4) | [![HITOKOBU DR41の動画を見る](docs/media/hitokobu.jpg)](https://sunwood-ai-labs.github.io/ai-rally-cars-cadquery/media/hitokobu41-making.mp4) | [![KIRISAME 13の動画を見る](docs/media/kirisame.jpg)](https://sunwood-ai-labs.github.io/ai-rally-cars-cadquery/media/kirisame13-making.mp4) |
+| [場面の設定](film/one_opus.py) | [場面の設定](film/one_sonnet.py) | [場面の設定](film/one_glm.py) |
+
+3本の動画を作ったコードを、そのまま [film/](film/README.md) に入れました。画像を押すと、音つきの動画が開きます。
+
+車そのもののCADコードと設計の記録は、もう1つのリポジトリ [AI Rally Cars in CadQuery](https://github.com/Sunwood-ai-labs/ai-rally-cars-cadquery/blob/main/README.ja.md) にあります。[3Dデモ](https://sunwood-ai-labs.github.io/ai-rally-cars-cadquery/?lang=ja) では、ブラウザで車を組み立てられます。
+
+[![CADのリポジトリを開く。赤、黄色、紫のラリーカー3台](https://raw.githubusercontent.com/Sunwood-ai-labs/ai-rally-cars-cadquery/main/assets/readme/header.ja.png)](https://github.com/Sunwood-ai-labs/ai-rally-cars-cadquery/blob/main/README.ja.md)
+
+## 🎞️ コマで見る構成
+
+KAGARI 86の全23場面です。1920×1080、毎秒30コマ、合計3,648コマで、121.6秒になります。
+
+| | | | |
+|---|---|---|---|
+| ![完成した車を先に見せる](docs/media/frames/01-reveal.jpg)<br>**0:00.0** 7.0秒・210コマ<br>完成した車を先に見せる | ![車輪と灯りに寄る](docs/media/frames/02-close.jpg)<br>**0:07.0** 7.2秒・216コマ<br>車輪と灯りに寄る | ![数字から線、線から最初の塊へ](docs/media/frames/03-code.jpg)<br>**0:14.2** 10.5秒・315コマ<br>数字から線、線から最初の塊へ | ![塊をくり抜き、ドアと窓を切る](docs/media/frames/04-b02.jpg)<br>**0:24.7** 2.8秒・84コマ<br>塊をくり抜き、ドアと窓を切る |
+| ![床と骨格](docs/media/frames/05-b03.jpg)<br>**0:27.5** 2.6秒・78コマ<br>床と骨格 | ![乗員を守るかご](docs/media/frames/06-b04.jpg)<br>**0:30.1** 2.0秒・60コマ<br>乗員を守るかご | ![失敗1：床に穴。1枚板に直す](docs/media/frames/07-f1.jpg)<br>**0:32.1** 5.2秒・156コマ<br>失敗1：床に穴。1枚板に直す | ![エンジンと動力系](docs/media/frames/08-b05.jpg)<br>**0:37.3** 2.0秒・60コマ<br>エンジンと動力系 |
+| ![足回りとブレーキ](docs/media/frames/09-b06.jpg)<br>**0:39.3** 1.6秒・48コマ<br>足回りとブレーキ | ![車輪](docs/media/frames/10-b07.jpg)<br>**0:40.9** 1.6秒・48コマ<br>車輪 | ![計器とひさし](docs/media/frames/11-b08.jpg)<br>**0:42.5** 1.8秒・54コマ<br>計器とひさし | ![ハンドル、ペダル、座席](docs/media/frames/12-b10.jpg)<br>**0:44.3** 2.0秒・60コマ<br>ハンドル、ペダル、座席 |
+| ![失敗2：座面が170mm長い](docs/media/frames/13-f2.jpg)<br>**0:46.3** 5.2秒・156コマ<br>失敗2：座面が170mm長い | ![外装をかぶせ、灯りを前へ](docs/media/frames/14-b13.jpg)<br>**0:51.5** 3.0秒・90コマ<br>外装をかぶせ、灯りを前へ | ![ゼッケンと模様](docs/media/frames/15-b15.jpg)<br>**0:54.5** 2.6秒・78コマ<br>ゼッケンと模様 | ![失敗3：灯りが浮いている](docs/media/frames/16-f3.jpg)<br>**0:57.1** 5.4秒・162コマ<br>失敗3：灯りが浮いている |
+| ![駆動方式を考え直す](docs/media/frames/17-rethink.jpg)<br>**1:02.5** 9.5秒・285コマ<br>駆動方式を考え直す | ![軸が回り、力が後ろへ](docs/media/frames/18-eng.jpg)<br>**1:12.0** 5.6秒・168コマ<br>軸が回り、力が後ろへ | ![走る向きに車輪が回る](docs/media/frames/19-drive.jpg)<br>**1:17.6** 10.0秒・300コマ<br>走る向きに車輪が回る | ![10回の見直し](docs/media/frames/20-shots.jpg)<br>**1:27.6** 7.5秒・225コマ<br>10回の見直し |
+| ![480の部品が集まる](docs/media/frames/21-asm.jpg)<br>**1:35.1** 11.0秒・330コマ<br>480の部品が集まる | ![運転席へ入る](docs/media/frames/22-cabin.jpg)<br>**1:46.1** 9.0秒・270コマ<br>運転席へ入る | ![走り去り、名前で終わる](docs/media/frames/23-end.jpg)<br>**1:55.1** 6.5秒・195コマ<br>走り去り、名前で終わる |  |
+
+- 部品が増える場面は1.6〜3.0秒、失敗の場面は5.2〜5.4秒です。
+- 0:14.2から1:02.5までは、カメラが1本の道を通り続けます。通る点は [one_opus.py](film/one_opus.py) の `CAM` にあります。
+- 背景が白くなるのは、480の部品が集まる場面だけです。
+
+## 🧰 使ったもの
+
+| 役割 | 使ったもの |
+|---|---|
+| 形を作り、途中を残す | CadQuery 2.8、[kit/rallykit.py](kit/rallykit.py) |
+| 画を描く | Blender 4.5のCycles。1コマ24サンプル＋ノイズ除去 |
+| 文字を重ねる | Python 3.12、Pillow、書体はKaisei Decol |
+| 効果音 | NumPyとSciPyで計算 |
+| 曲 | Lyria 4 |
+| 1本にまとめる | ffmpeg |
+
+## ▶️ 動かす
+
+[uv](https://docs.astral.sh/uv/)、Blender 4.5、NVIDIA RTXのGPU、ffmpegが必要です。Windowsでは Git Bash を使います。
+
+```bash
+git clone https://github.com/Sunwood-ai-labs/making-film-playbook
+cd making-film-playbook
+uv sync
+export BLENDER=/path/to/blender PY=$PWD/.venv/Scripts/python.exe   # Linuxでは .venv/bin/python
+$PY film/get.py kagari86          # 途中の版と曲を取ってくる（約420MB）
+cd film
+"$BLENDER" -b -P one.py -- opus still f1:1.8          # まず1枚
+bash render.sh opus 2                                 # 全コマ。途中で止めても続きから描ける
+bash build.sh opus ../kagari.mp4 music/kagari86.wav 0.3
+```
+
+コードの中では、KAGARIを `opus`、HITOKOBUを `sonnet`、KIRISAMEを `glm` と呼んでいます。ファイルごとの役割は [film/README.md](film/README.md) にあります。
+
+## 🤖 スキルとして使う
+
+[skills/making-film](skills/making-film/SKILL.md) は、同じ作り方をAIエージェントに任せるためのスキルです。手引きの全章と依頼文を同梱しているので、フォルダを写すだけで使えます。
+
+```bash
+cp -r skills/making-film ~/.claude/skills/     # Claude Code
+cp -r skills/making-film ~/.codex/skills/      # Codex
+```
+
+写したあと「この設計の履歴からメイキング動画を作って」と頼みます。途中の記録があるかを調べ、話を組み、静止画を見せてから動画を描く順に進めます。
+
+## 📁 フォルダの中身
+
+```text
+playbook/   手引きの本文（日本語・英語）
+film/       3台の動画を作ったコード。場面、文字、音、組み立て
+kit/        途中の版を残す道具
+skills/     手順と手引きを同梱したエージェント用スキル
+prompts/    見た目と曲の依頼文
+docs/       GitHub Pagesのデモ
+```
+
+## 📐 確かめたこと
+
+- `film/` のコードをこの配置で動かし、3台とも静止画を描きました。同じ瞬間を公開中の動画のコマと比べ、同じ画になることを見ています。全編を最初から描き直す確認は、この配置ではしていません。
+- READMEの時刻とコマ数、スキルに同梱した手引きは、コードと食い違うと自動の検査で止まります。
+- 動かしたのはWindows 11とNVIDIAのGPUです。ほかの環境では試していません。
+- コードは3台の車に合わせて書いてあります。ほかの題材では、部品名の選び方とカメラの位置を書き換えます。
+- 車は架空で、性能は計算値です。軸を流れる光と滑車の回転は映像の演出です。
+
+## 📄 ライセンス
+
+コードと文書は [MIT](LICENSE) です。書体は元のライセンスに従います。[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) を見てください。

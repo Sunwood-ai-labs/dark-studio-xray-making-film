@@ -1,0 +1,17 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Check film code, playbook, skill and demo
+        run: python scripts/validate.py
+      - name: Lint README structure
+        run: python scripts/lint_readme_polish.py --repo . --require-demo
